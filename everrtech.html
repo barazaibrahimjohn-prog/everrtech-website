@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Evertech Tech LTD - Quality Smartphones in Kenya">
+<meta name="keywords" content="Evertech, Smartphones, Samsung, Kenya Phones">
+<meta name="author" content="Evertech Tech LTD">
+<meta name="theme-color" content="#0f2027">
+
+<title>Evertech Tech LTD | Official Store</title>
+
+<link rel="icon" href="favicon.ico">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+/* HEADER */
+header{
+    background:#000;
+    padding:20px;
+    text-align:center;
+    font-size:28px;
+    letter-spacing:3px;
+    font-weight:bold;
+}
+
+/* NAVIGATION */
+nav{
+    background:#111;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00ffcc;
+}
+
+/* SEARCH BAR */
+.search-bar{
+    text-align:center;
+    margin:30px 0;
+}
+
+.search-bar input{
+    padding:10px;
+    width:300px;
+    border:none;
+    border-radius:5px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:40px;
+    background:rgba(255,255,255,0.1);
+}
+
+th, td{
+    padding:15px;
+    text-align:center;
+}
+
+th{
+    background:#00ffcc;
+    color:black;
+}
+
+tr:nth-child(even){
+    background:rgba(255,255,255,0.05);
+}
+
+tr:hover{
+    background:rgba(0,255,204,0.2);
+    transition:0.3s;
+}
+
+img{
+    border-radius:8px;
+    transition:0.3s;
+}
+
+img:hover{
+    transform:scale(1.1);
+}
+
+/* FORM */
+.form-section{
+    background:rgba(0,0,0,0.5);
+    padding:30px;
+    border-radius:10px;
+    margin-bottom:40px;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    background:#00ffcc;
+    padding:10px 20px;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:white;
+    color:black;
+}
+
+/* CONTACT SECTION */
+.contact-info{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.contact-info a{
+    color:#00ffcc;
+    text-decoration:none;
+    display:block;
+    margin:10px 0;
+}
+
+/* FOOTER */
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+/* BACK TO TOP */
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    display:none;
+    background:#00ffcc;
+    border:none;
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    table, thead, tbody, th, td, tr{
+        display:block;
+    }
+
+    th{
+        display:none;
+    }
+
+    td{
+        border-bottom:1px solid #444;
+    }
+
+    .search-bar input{
+        width:90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    EVERTECH TECH LTD
+</header>
+
+<nav>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search product..." onkeyup="searchProduct()">
+</div>
+
+<section id="catalogue">
+<table id="productTable">
+<thead>
+<tr>
+<th>Product</th>
+<th>Image</th>
+<th>Price (KSH)</th>
+<th>Location</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>SAM A07</td>
+<td><img src="a07.jfif" width="70" height="70"></td>
+<td>17,500</td>
+<td>Eastleigh</td>
+</tr>
+
+<tr>
+<td>SAM A17</td>
+<td><img src="a17.webp" width="70" height="70"></td>
+<td>26,000</td>
+<td>Nyeri</td>
+</tr>
+
+<tr>
+<td>SAM A06</td>
+<td><img src="a06.jfif" width="70" height="70"></td>
+<td>16,500</td>
+<td>Machakos</td>
+</tr>
+
+<tr>
+<td>SAM A56</td>
+<td><img src="a56.jfif" width="70" height="70"></td>
+<td>48,000</td>
+<td>Kilimani</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section id="order" class="form-section">
+<h2>Place an Order</h2>
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<select required>
+<option value="">Select Product</option>
+<option>SAM A07</option>
+<option>SAM A17</option>
+<option>SAM A06</option>
+<option>SAM A56</option>
+</select>
+<textarea rows="4" placeholder="Delivery Address"></textarea>
+<button type="submit">Submit Order</button>
+</form>
+</section>
+
+<section id="contact" class="contact-info">
+<h2>Contact Us</h2>
+
+<a href="tel:0720102884">📞 0720102884</a>
+<a href="mailto:everlinemwanza8@gmail.com">📧 everlinemwanza8@gmail.com</a>
+
+<p>Location: Nairobi, Kenya</p>
+<p>Open Hours: Mon - Sat | 8AM - 7PM</p>
+
+</section>
+
+<footer>
+© 2026 Evertech Tech LTD | All Rights Reserved
+</footer>
+
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+<script>
+
+/* SEARCH FUNCTION */
+function searchProduct(){
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let table = document.getElementById("productTable");
+    let tr = table.getElementsByTagName("tr");
+
+    for(let i = 1; i < tr.length; i++){
+        let td = tr[i].getElementsByTagName("td")[0];
+        if(td){
+            let textValue = td.textContent || td.innerText;
+            tr[i].style.display = textValue.toLowerCase().indexOf(input) > -1 ? "" : "none";
+        }
+    }
+}
+
+/* BACK TO TOP */
+window.onscroll = function(){
+    let btn = document.getElementById("topBtn");
+    btn.style.display = document.documentElement.scrollTop > 200 ? "block" : "none";
+}
+
+function scrollToTop(){
+    document.documentElement.scrollTop = 0;
+}
+
+/* FORM ALERT */
+document.querySelector("form").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Order submitted successfully!");
+});
+</script>
+
+</body>
+</html>
